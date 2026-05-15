@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hola, soy Francis
+**Junior Dev** apasionado por la lógica, sistemas y problemas complejos
 
-<!--
-**floffredodev/floffredodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 Actualmente creando proyectos prácticos para entrar al mundo laboral
+- 🌱 Aprendiendo Python, JavaScript y desarrollo backend
+- 💡 Me interesa especialmente la automatización y sistemas de gestión
+- 📍 GYE
 
-Here are some ideas to get you started:
+### Tecnologías que estoy usando:
+`Python` `JavaScript` `HTML` `CSS` `Git` `SQL`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Proyectos destacados
+In dev
